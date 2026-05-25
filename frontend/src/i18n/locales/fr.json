@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "explore": "Explorer",
+    "communities": "Communautés",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profil",
+    "opportunities": "Opportunités",
+    "academy": "Académie",
+    "premium": "Premium",
+    "settings": "Paramètres",
+    "help": "Aide",
+    "logout": "Déconnexion",
+    "events": "Événements"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "username": "Nom d'utilisateur",
+    "confirmPassword": "Confirmer le mot de passe",
+    "welcome": "Bienvenue sur le réseau des esprits curieux",
+    "join": "Rejoignez la communauté des esprits curieux",
+    "createAccount": "Créer un compte",
+    "forgotPassword": "Mot de passe oublié ?",
+    "remember": "Se souvenir de moi",
+    "noAccount": "Pas encore de compte ?",
+    "alreadyAccount": "Déjà un compte ?",
+    "orContinueWith": "Ou continuer avec",
+    "logout": "Déconnexion"
+  },
+  "post": {
+    "create": "Publier",
+    "share": "Qu'avez-vous à partager aujourd'hui ?",
+    "likes": "J'aime",
+    "comments": "Commentaires",
+    "shares": "Partages",
+    "saves": "Sauvegardes",
+    "repost": "Repartager",
+    "cite": "Citer",
+    "report": "Signaler",
+    "hide": "Masquer",
+    "save": "Sauvegarder",
+    "copyLink": "Copier le lien",
+    "shareExternal": "Partager à l'externe"
+  },
+  "profile": {
+    "editProfile": "Modifier le profil",
+    "followers": "Abonnés",
+    "following": "Abonnements",
+    "contributions": "Contributions",
+    "memberSince": "Membre depuis",
+    "follow": "Suivre",
+    "unfollow": "Ne plus suivre",
+    "message": "Message",
+    "block": "Bloquer",
+    "report": "Signaler"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "Aucune notification",
+    "markAllRead": "Tout marquer comme lu"
+  },
+  "messages": {
+    "title": "Messages",
+    "newConversation": "Nouveau message",
+    "empty": "Aucune conversation",
+    "typeMessage": "Écrivez votre message..."
+  },
+  "search": {
+    "placeholder": "Rechercher des personnes, posts, communautés...",
+    "recent": "Recherches récentes",
+    "trending": "Tendances",
+    "noResults": "Aucun résultat trouvé"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "account": "Compte",
+    "appearance": "Apparence",
+    "privacy": "Confidentialité",
+    "notifications": "Notifications",
+    "accessibility": "Accessibilité",
+    "subscription": "Abonnement",
+    "language": "Langue",
+    "theme": "Thème",
+    "dark": "Sombre",
+    "light": "Clair",
+    "sepia": "Lecture"
+  }
+}

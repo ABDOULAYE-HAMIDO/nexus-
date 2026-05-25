@@ -1,0 +1,61 @@
+# ── Framework ──────────────────────────────────────────────────────────────
+Django==5.2.14
+djangorestframework==3.15.2
+django-cors-headers==4.4.0
+django-filter==24.2
+drf-spectacular==0.27.2        # OpenAPI 3 / Swagger auto-doc
+
+# ── Authentification ───────────────────────────────────────────────────────
+djangorestframework-simplejwt==5.3.1
+social-auth-app-django==5.9.0  # OAuth Google, GitHub, LinkedIn
+django-allauth==65.17.0
+argon2-cffi==23.1.0            # Hachage passwords ultra-sécurisé
+
+# ── Temps réel (WebSockets) ────────────────────────────────────────────────
+channels==4.1.0
+channels-redis==4.2.0
+daphne==4.1.2                  # Serveur ASGI
+
+# ── Tâches asynchrones ─────────────────────────────────────────────────────
+celery==5.4.0
+redis==5.0.7
+django-celery-beat==2.8.0      # Tâches périodiques
+django-celery-results==2.5.1
+
+# ── Base de données ─────────────────────────────────────────────────────────
+psycopg[binary]==3.1.20        # Driver PostgreSQL moderne
+
+# ── Recherche ───────────────────────────────────────────────────────────────
+elasticsearch==8.14.0
+elasticsearch-dsl==8.9.0
+django-elasticsearch-dsl==8.0
+
+# ── Stockage médias ─────────────────────────────────────────────────────────
+django-storages==1.14.4
+boto3==1.34.144                # Client S3/MinIO
+
+# ── Traitement médias ───────────────────────────────────────────────────────
+Pillow==10.4.0
+ffmpeg-python==0.2.0
+
+# ── Paiements ───────────────────────────────────────────────────────────────
+stripe==10.5.0
+
+# ── Utilitaires ─────────────────────────────────────────────────────────────
+python-environ==0.4.54
+django-environ==0.11.2
+python-dotenv==1.0.1
+django-extensions==3.2.3
+gunicorn==22.0.0
+whitenoise==6.7.0
+python-json-logger==2.0.7
+
+# ── 2FA / TOTP ──────────────────────────────────────────────────────────────
+pyotp==2.9.0                   # TOTP pour double authentification
+qrcode[pil]==7.4.2             # Génération de QR codes pour 2FA
+
+# ── IA ──────────────────────────────────────────────────────────────────────
+openai-whisper==20231117       # Sous-titres automatiques
+detoxify==0.5.2                # Pré-modération toxicité
+numpy==1.26.4
+scipy==1.13.1

@@ -1,0 +1,5 @@
+-r base.txt
+
+sentry-sdk[django]==2.8.0
+prometheus-client==0.20.0
+django-prometheus==2.3.1
